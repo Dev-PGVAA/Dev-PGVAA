@@ -5,7 +5,6 @@ Full-stack developer building cybersecurity tools, self-hosted networking infras
 #### Featured Projects
 - **[claim-trail](https://github.com/Dev-PGVAA/claim-trail)** — *Claim Trail*, an auditable bilingual (EN/RU) claim-to-source provenance explorer with a verbatim UTF-16 quote gate, citation-hop primary-source tracing (SearXNG, Europe PMC), multi-group counterfactual ("what changes without this source?") analysis, live SSE pipeline, and W3C PROV JSON-LD exports (Next.js 16, TypeScript, Bun, PostgreSQL).
 - **[Safe-Net](https://github.com/safe-net-org/Safe-Net)** — Full-stack cybersecurity learning platform, phishing simulator, live URL scanner, and Chrome extension powered by a shared TypeScript rule engine (`@safe-net/guard-core`), Next.js, NestJS, PostgreSQL, and an optional Python ML service.
-- **[skills](https://github.com/Dev-PGVAA/skills)** — Modular kit of 18 `SKILL.md` agent workflows for Codex, Claude Code, Cursor, and T3 Code (Python & Shell).
 - **[ufc-tracker](https://github.com/Dev-PGVAA/ufc-tracker)** — *Octagon·Live*, a fully client-side UFC & RAF fight tracker built with Astro 4, React islands, Framer Motion, and shared build/runtime scrapers.
 
 #### Tech Stack & Focus
